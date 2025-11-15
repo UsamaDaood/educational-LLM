@@ -38,7 +38,7 @@ educational_llm/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/educational-llm.git
+git clone https://github.com/UsamaDaood/educational-llm.git
 cd educational-llm
 ```
 
